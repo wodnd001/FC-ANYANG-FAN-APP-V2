@@ -343,6 +343,12 @@ html,body,button,input,select,textarea{font-family:'Vitro Inspire','Noto Sans KR
 .ticket-return-scan-button,.ticket-return-submit{width:100%;min-height:46px;border:0;border-radius:11px;background:#cda55f;color:#26113c;font:700 13px 'Vitro Inspire','Noto Sans KR',sans-serif}.ticket-return-scanner{margin:10px 0;padding:11px;border:1px solid #5c4074;border-radius:13px;background:#16092a;text-align:center}.ticket-return-scanner video{display:block;width:100%;max-height:235px;border-radius:9px;background:#10071d;object-fit:cover}.ticket-return-scanner p{margin:8px 0;color:#e9def2;font-size:10px}.ticket-return-scanner button{padding:8px 13px;border:1px solid #80629b;border-radius:9px;background:#32135a;color:#fff;font:11px 'Vitro Inspire','Noto Sans KR',sans-serif}
 .ticket-return-serial-form{display:grid;gap:7px;margin-top:15px}.ticket-return-serial-form label,.ticket-return-reward-label{color:#e3c276;font-size:10px;font-weight:700}.ticket-return-serial-form>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px}.ticket-return-serial-form input,.ticket-return-reward{min-width:0;min-height:43px;padding:0 11px;border:1px solid #62477c;border-radius:9px;background:#190b2d;color:#fff;font:13px 'Vitro Inspire','Noto Sans KR',sans-serif;letter-spacing:1px}.ticket-return-serial-form input::placeholder{color:#a997b7;letter-spacing:0}.ticket-return-serial-form button{padding:0 12px;border:1px solid #cda55f;border-radius:9px;background:#cda55f;color:#24123d;font:700 11px 'Vitro Inspire','Noto Sans KR',sans-serif}.ticket-return-status{min-height:32px;margin:8px 1px 0;color:#cbb9da;font-size:9px;line-height:1.6}.ticket-return-queue-head{display:flex;align-items:center;justify-content:space-between;margin-top:9px}.ticket-return-queue-head h4{margin:0;color:#fff;font-size:13px}.ticket-return-queue-head span{color:#e3c276;font-size:10px}.ticket-return-queue{display:grid;gap:6px;margin-top:8px}.ticket-return-serial-row{display:flex;align-items:center;justify-content:space-between;padding:9px 11px;border:1px solid #594072;border-radius:9px;background:#321a50}.ticket-return-serial-row>span{display:flex;align-items:baseline;gap:10px}.ticket-return-serial-row b{color:#fff;font:700 12px 'DM Sans','Vitro Inspire',sans-serif;letter-spacing:1px}.ticket-return-serial-row small{color:#cfbcdf;font-size:9px}.ticket-return-serial-row button{width:27px;height:27px;border:1px solid #755b91;border-radius:50%;background:#24113a;color:#eee;font-size:18px}.ticket-return-reward-label{display:block;margin:14px 0 6px}.ticket-return-reward{width:100%;letter-spacing:0}.ticket-return-submit{margin-top:12px}.ticket-return-submit:disabled{opacity:.48}.ticketbook-subheading{margin:18px 0 8px;color:#e4cb8c;font-size:12px}.ticketbook-voucher{display:grid;gap:5px;margin-top:8px;padding:12px;border:1px solid #b18b4e;border-radius:11px;background:#382a42}.ticketbook-voucher b{color:#f0d28e;font-size:11px}.ticketbook-voucher span,.ticketbook-voucher small{color:#cbbbd9;font-size:9px;line-height:1.5}.ticketbook-demo-note{margin:12px 0 0;color:#ad9cbd;font-size:9px;line-height:1.6}
 </style>
+<style>
+.my-profile-copy #myProfileSubline{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;letter-spacing:.25px}.my-profile-subline-label{color:#c8b8d5;font-size:8px;letter-spacing:.55px}.my-attendance-tier{display:inline-flex;align-items:center;padding:3px 7px;border:1px solid #cda55f;border-radius:999px;background:#cda55f1c;color:#f0d28e;font-size:8px;font-weight:800;letter-spacing:.5px;white-space:nowrap}.my-attendance-tier.is-progress{border-color:#6a557d;background:#2b1a3a;color:#c7b5d5}
+</style>
+<style>
+.my-topline .my-settings-menu{position:absolute;z-index:20;right:14px;top:56px;min-width:142px;padding:6px;border:1px solid #594074;border-radius:12px;background:#26123c;box-shadow:0 10px 28px #0008}.my-settings-menu[hidden]{display:none}.my-settings-menu button{width:100%;min-height:42px;padding:0 13px;border:0;border-radius:8px;background:transparent;color:#f7f1fc;text-align:left;font:600 12px 'Vitro Inspire','Noto Sans KR',sans-serif}.my-settings-menu button:active{background:#42205e;color:#f0d28e}
+</style>
 </head>
 <body>
   <div class="app-shell">
@@ -490,7 +496,7 @@ html,body,button,input,select,textarea{font-family:'Vitro Inspire','Noto Sans KR
       <div class="match-source-links"><a href="https://www.kleague.com/club/club.do?teamId=K27" target="_blank" rel="noopener noreferrer">공식 순위·구단 정보 ↗</a><a href="https://www.kleague.com/record/player.do?leagueId=1" target="_blank" rel="noopener noreferrer">공식 선수 기록 ↗</a><a href="https://fc-anyang.com/match/match.asp" target="_blank" rel="noopener noreferrer">공식 경기 일정 ↗</a></div>
     </section>    <section class="my-screen" id="myScreen" hidden aria-labelledby="myTitle">
       <div class="my-home-view" data-my-view="home">
-        <header class="my-topline"><h2 id="myTitle">MY</h2><button class="my-settings" id="mySettings" aria-label="MY 설정">⚙</button></header>
+        <header class="my-topline"><h2 id="myTitle">MY</h2><button class="my-settings" id="mySettings" aria-label="MY 설정" aria-expanded="false" aria-controls="mySettingsMenu">⚙</button><div class="my-settings-menu" id="mySettingsMenu" role="menu" hidden><button type="button" id="mySettingsLogout" role="menuitem">로그아웃</button></div></header>
         <section class="my-profile"><div class="my-avatar"><img src="assets/bati-profile-cutout.png" alt="바티 프로필 사진"></div><div class="my-profile-copy"><button id="myProfileButton"><span id="myGreeting">로그인이 필요해요</span><span class="my-profile-chevron">›</span></button><small id="myProfileSubline">로그인·회원가입하고 안양 팬 혜택을 만나보세요</small></div></section>
         <div class="my-anniversary" id="myAnniversary"><span class="anniversary-mascots"><img src="assets/bati-nari-cutout.png" alt="바티와 나리"></span><span class="anniversary-copy">우리의 믿음은 굳건하다</span></div>
         <section class="my-membership-card"><div class="my-member-heading"><span class="my-membership-crest">A</span><strong id="myMembershipName">일반회원</strong><span class="my-member-level" id="myMembershipLevel">미등록</span></div><button id="registerMembership"><span class="my-plus">＋</span><b id="membershipCardPrompt">모바일 멤버십을 등록하고<br>회원 혜택을 확인해보세요!</b><small>등록하기　›</small></button><article class="my-season-pass" id="mySeasonPass" hidden aria-label="FC 안양 2026 시즌권 카드"><div class="season-pass-orbit"></div><div class="season-pass-top"><span>FC ANYANG</span><b>2026 SEASON TICKET</b></div><div class="season-pass-body"><div class="season-pass-crest"><img src="https://tv.kleague.com/image/410x410/cf1d6330-63fc-45a5-aea9-d224dc3d6275.png?v=20250225103628" alt="FC 안양 엠블럼"></div><div class="season-pass-name"><small id="seasonPassTier">VIOLET</small><strong id="seasonPassOwner">바티 님</strong><span id="seasonPassSeat">FC ANYANG MEMBER</span></div></div><div class="season-pass-footer"><span>OUR CHALLENGE GOES ON</span><div class="season-pass-barcode" aria-hidden="true"></div><small id="seasonPassCode">회원 바코드 등록 완료</small></div></article></section>
@@ -1387,6 +1393,18 @@ function readMyVisits() {
   try { return JSON.parse(localStorage.getItem(MY_VISITS_KEY) || '[]'); }
   catch { return []; }
 }
+function getFanAttendanceTier() {
+  const season = String(new Date().getFullYear());
+  const seasonVisits = readMyVisits().filter((visit) => String(visit.date || '').startsWith(season)).length;
+  const tiers = [
+    { minimum: 20, name: 'PLATINUM' },
+    { minimum: 15, name: 'GOLD' },
+    { minimum: 10, name: 'SILVER' },
+    { minimum: 5, name: 'BRONZE' }
+  ];
+  const current = tiers.find((tier) => seasonVisits >= tier.minimum);
+  return { label: current?.name || 'NEXT · BRONZE', isProgress: !current };
+}
 function renderMyRecords() {
   const visits = readMyVisits();
   const wins = visits.filter((visit) => visit.outcome === 'win').length;
@@ -1561,7 +1579,14 @@ function renderMyProfile() {
   }
   anniversary.classList.remove('login-prompt');
   greeting.textContent = `안녕하세요, ${user.nickname || user.name || '바티'} 님`;
-  subline.textContent = user.email || user.phone || 'FC ANYANG · PURPLE MEMBER';
+  const attendanceTier = getFanAttendanceTier();
+  const memberLabel = document.createElement('span');
+  memberLabel.className = 'my-profile-subline-label';
+  memberLabel.textContent = 'FC ANYANG PURPLE MEMBER';
+  const tierBadge = document.createElement('span');
+  tierBadge.className = `my-attendance-tier${attendanceTier.isProgress ? ' is-progress' : ''}`;
+  tierBadge.textContent = attendanceTier.label;
+  subline.replaceChildren(memberLabel, tierBadge);
   const joined = new Date(user.joinedAt || Date.now());
   const today = new Date();
   joined.setHours(0,0,0,0); today.setHours(0,0,0,0);
@@ -1707,9 +1732,16 @@ document.querySelectorAll('[data-auth-social]').forEach((button) => button.addEv
   const account = { name: '바티', email: '', phone: '', provider, joinedAt: new Date().toISOString() };
   completeDemoLogin(account, `${provider} 간편 로그인 시연을 완료했어요.`);
 }));
-document.getElementById('authLogout').addEventListener('click', () => {
-  localStorage.removeItem(AUTH_USER_KEY); document.getElementById('authScreen').hidden = true; renderMyProfile(); renderMembershipCard(); showMessage('로그아웃했어요.');
-});
+function logoutCurrentUser() {
+  localStorage.removeItem(AUTH_USER_KEY);
+  document.getElementById('authScreen').hidden = true;
+  document.getElementById('mySettingsMenu').hidden = true;
+  document.getElementById('mySettings').setAttribute('aria-expanded', 'false');
+  renderMyProfile();
+  renderMembershipCard();
+  showMessage('로그아웃했어요.');
+}
+document.getElementById('authLogout').addEventListener('click', logoutCurrentUser);
 function selectMyCheckinTab(tabName) {
   document.querySelectorAll('[data-my-tab]').forEach((tab) => {
     const active = tab.dataset.myTab === tabName;
@@ -1737,7 +1769,27 @@ document.querySelectorAll('[data-my-tab]').forEach((button) => button.addEventLi
   if (button.dataset.myTab === 'history') renderMyRecords();
 }));
 document.querySelector('[data-my-tab-jump="verify"]').addEventListener('click', () => selectMyCheckinTab('verify'));
-document.getElementById('mySettings').addEventListener('click', () => showMessage('회원 설정은 로그인 기능 연동 후 이용할 수 있어요.'));
+const mySettingsButton = document.getElementById('mySettings');
+const mySettingsMenu = document.getElementById('mySettingsMenu');
+mySettingsButton.addEventListener('click', () => {
+  const isOpen = mySettingsMenu.hidden;
+  mySettingsMenu.hidden = !isOpen;
+  mySettingsButton.setAttribute('aria-expanded', String(isOpen));
+});
+document.getElementById('mySettingsLogout').addEventListener('click', logoutCurrentUser);
+document.addEventListener('click', (event) => {
+  if (!mySettingsMenu.hidden && !mySettingsMenu.contains(event.target) && !mySettingsButton.contains(event.target)) {
+    mySettingsMenu.hidden = true;
+    mySettingsButton.setAttribute('aria-expanded', 'false');
+  }
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && !mySettingsMenu.hidden) {
+    mySettingsMenu.hidden = true;
+    mySettingsButton.setAttribute('aria-expanded', 'false');
+    mySettingsButton.focus();
+  }
+});
 renderMyProfile();
 function renderMembershipCard() {
   const membership = readMembershipRegistration();
@@ -1915,6 +1967,7 @@ document.querySelectorAll('[data-my-outcome]').forEach((button) => button.addEve
   pendingMyScanCode = '';
   document.getElementById('myResultEntry').hidden = true;
   renderMyRecords();
+  renderMyProfile();
   showMessage('직관 기록을 저장했어요! 엠블럼 도장을 확인해보세요.');
 }));
 document.getElementById('shareMyRecord').addEventListener('click', async () => {
